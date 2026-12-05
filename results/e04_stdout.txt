@@ -1,0 +1,44 @@
+pybullet build time: Dec  4 2026 13:00:10
+[INFO] BaseAviary.__init__() loaded parameters from the drone's .urdf:
+[INFO] m 0.027000, L 0.039700,
+[INFO] ixx 0.000014, iyy 0.000014, izz 0.000022,
+[INFO] kf 3.160000e-10, km 7.940000e-12,
+[INFO] t2w 2.250000, max_speed_kmh 30.000000,
+[INFO] gnd_eff_coeff 11.368590, prop_radius 0.023135,
+[INFO] drag_xy_coeff 0.000001, drag_z_coeff 0.000001,
+[INFO] dw_coeff_1 2267.180000, dw_coeff_2 0.160000, dw_coeff_3 -0.110000
+[INFO] BaseAviary.__init__() loaded parameters from the drone's .urdf:
+[INFO] m 0.027000, L 0.039700,
+[INFO] ixx 0.000014, iyy 0.000014, izz 0.000022,
+[INFO] kf 3.160000e-10, km 7.940000e-12,
+[INFO] t2w 2.250000, max_speed_kmh 30.000000,
+[INFO] gnd_eff_coeff 11.368590, prop_radius 0.023135,
+[INFO] drag_xy_coeff 0.000001, drag_z_coeff 0.000001,
+[INFO] dw_coeff_1 2267.180000, dw_coeff_2 0.160000, dw_coeff_3 -0.110000
+[INFO] BaseAviary.__init__() loaded parameters from the drone's .urdf:
+[INFO] m 0.027000, L 0.039700,
+[INFO] ixx 0.000014, iyy 0.000014, izz 0.000022,
+[INFO] kf 3.160000e-10, km 7.940000e-12,
+[INFO] t2w 2.250000, max_speed_kmh 30.000000,
+[INFO] gnd_eff_coeff 11.368590, prop_radius 0.023135,
+[INFO] drag_xy_coeff 0.000001, drag_z_coeff 0.000001,
+[INFO] dw_coeff_1 2267.180000, dw_coeff_2 0.160000, dw_coeff_3 -0.110000
+                          crash    rmse     iae  ...  settle  effort  smooth
+condition  controller                            ...                        
+nominal    IT2-TSK          0.0  0.2313  0.6086  ...  0.9139  2.7771  0.5748
+           PID              0.0  0.2305  0.7065  ...  1.0062  3.6259  0.7050
+           T1-TSK           0.0  0.2313  0.6100  ...  0.9146  2.7653  0.5664
+           Teacher (PPO)    0.0  0.2317  0.6140  ...  0.9035  2.7947  0.6194
+randomized IT2-TSK          0.0  0.2315  0.6840  ...  0.9354  4.0390  0.5770
+           PID              0.0  0.2304  0.7398  ...  1.1403  4.9221  0.7214
+           T1-TSK           0.0  0.2315  0.6846  ...  0.9458  4.0316  0.5682
+           Teacher (PPO)    0.0  0.2316  0.6826  ...  0.9313  4.0833  0.6183
+
+[8 rows x 7 columns]
+   student  rmse_xy  rmse_z
+0  IT2-TSK   0.2148  0.2425
+1   T1-TSK   0.2156  0.2354
+  controller   rho_xy    rho_z
+0        PID  0.99722  0.99916
+1    IT2-TSK      NaN      NaN
+2     T1-TSK      NaN      NaN

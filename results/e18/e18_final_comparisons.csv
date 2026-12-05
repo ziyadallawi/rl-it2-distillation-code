@@ -1,0 +1,65 @@
+a,b,task,condition,metric,n_pairs,rel_pct,ci_lo,ci_hi,seeds_a_better
+Final (xy 9 rules + z linear),PID,regulation,train,iae,100,-0.7646704724984154,-2.5011550427150278,1.0063774404636345,3
+Final (xy 9 rules + z linear),Teacher (PPO),regulation,train,iae,100,6.333274944051655,4.941335472200326,7.696049736358953,0
+Final (xy 9 rules + z linear),LQR (tuned xy+z),regulation,train,iae,100,10.017328041358864,8.462097639989102,11.604499550030251,0
+Final (xy 9 rules + z linear),E11 Linear 1 rule,regulation,train,iae,100,0.44975602790785596,-0.17432372039146485,1.0172943093793918,1
+Final (xy 9 rules + z linear),PID,regulation,train,final_err,100,-13.067888591720644,-16.777179583739972,-9.35436228407804,5
+Final (xy 9 rules + z linear),Teacher (PPO),regulation,train,final_err,100,21.75415801683974,18.224734084117458,25.294633574669742,0
+Final (xy 9 rules + z linear),LQR (tuned xy+z),regulation,train,final_err,100,36.12294272476128,32.13113924222414,40.17326355404849,0
+Final (xy 9 rules + z linear),E11 Linear 1 rule,regulation,train,final_err,100,-0.6992308664335027,-3.019946150136773,1.1707191323814305,2
+Final (xy 9 rules + z linear),PID,regulation,train,effort,100,-21.079349713334583,-23.738164662994958,-18.50980192185997,5
+Final (xy 9 rules + z linear),Teacher (PPO),regulation,train,effort,100,-9.003076406257113,-12.047552399341189,-6.142229957704209,5
+Final (xy 9 rules + z linear),LQR (tuned xy+z),regulation,train,effort,100,-24.299922637570287,-27.00129465278137,-21.672131598464357,5
+Final (xy 9 rules + z linear),E11 Linear 1 rule,regulation,train,effort,100,1.6377224086352764,0.4803782912602978,2.926114457090421,0
+Final (xy 9 rules + z linear),LQR (tuned xy+z),circle-3.5s,train,iae,100,40.83555677877209,37.16037146392587,44.67483943815355,0
+Final (xy 9 rules + z linear),Teacher (PPO),circle-3.5s,train,iae,100,13.476336287627465,11.14867246526677,15.778056231307763,0
+Final (xy 9 rules + z linear),PID,circle-3.5s,train,iae,100,16.40206122001509,13.249299032984046,19.414014822709095,0
+Final (xy 9 rules + z linear),xy linear + z linear,circle-3.5s,train,iae,100,-7.993976767433575,-11.64708259765633,-4.7524243969678714,5
+Final (xy 9 rules + z linear),IT2 9 rules,circle-3.5s,train,iae,100,2.5137257800560744,1.620551051009665,3.663496468605041,0
+Final (xy 9 rules + z linear),LQR (tuned xy+z),circle-6.0s,train,iae,100,51.078357661676016,46.67397378275034,55.64087561318735,0
+Final (xy 9 rules + z linear),Teacher (PPO),circle-6.0s,train,iae,100,10.343746422527788,7.946591841156711,12.755341739668532,0
+Final (xy 9 rules + z linear),PID,circle-6.0s,train,iae,100,20.382434166414157,16.24299294083836,24.360311016400626,0
+Final (xy 9 rules + z linear),xy linear + z linear,circle-6.0s,train,iae,100,-5.735094808716512,-9.228674164389933,-2.894992844712547,5
+Final (xy 9 rules + z linear),IT2 9 rules,circle-6.0s,train,iae,100,3.130706488658998,2.004861088736802,4.575761073391093,0
+Final (xy 9 rules + z linear),LQR (tuned xy+z),eight-3.5s,train,iae,100,13.09933552925073,9.466703938971397,16.467431695206336,0
+Final (xy 9 rules + z linear),Teacher (PPO),eight-3.5s,train,iae,100,22.02392634931983,18.905653584712432,24.915136433917823,0
+Final (xy 9 rules + z linear),PID,eight-3.5s,train,iae,100,7.810478367284565,4.8663735525064995,10.51680291553715,0
+Final (xy 9 rules + z linear),xy linear + z linear,eight-3.5s,train,iae,100,-14.21805156400128,-18.03673998560415,-10.039710624902261,5
+Final (xy 9 rules + z linear),IT2 9 rules,eight-3.5s,train,iae,100,0.892102331308332,0.4922926731672746,1.3193918414077122,0
+Final (xy 9 rules + z linear),LQR (tuned xy+z),eight-6.0s,train,iae,100,45.05421438509787,41.12495341365258,49.19116806439677,0
+Final (xy 9 rules + z linear),Teacher (PPO),eight-6.0s,train,iae,100,12.020687098037124,9.712604834626712,14.314641340839668,0
+Final (xy 9 rules + z linear),PID,eight-6.0s,train,iae,100,17.562088346104463,14.105496722263844,20.870157606666933,0
+Final (xy 9 rules + z linear),xy linear + z linear,eight-6.0s,train,iae,100,-7.0856171717146355,-10.680872857272057,-4.056197376082225,5
+Final (xy 9 rules + z linear),IT2 9 rules,eight-6.0s,train,iae,100,2.8149662669901345,1.8003040022337742,4.116260761399273,0
+Final (xy 9 rules + z linear),PID,regulation,wide,iae,100,5.179396166107734,3.4915601724145393,6.911107987231079,0
+Final (xy 9 rules + z linear),Teacher (PPO),regulation,wide,iae,100,5.5803504982078245,4.088537055847972,7.0527558784577,0
+Final (xy 9 rules + z linear),LQR (tuned xy+z),regulation,wide,iae,100,12.581609409985692,10.805412852791283,14.387814622129886,0
+Final (xy 9 rules + z linear),E11 Linear 1 rule,regulation,wide,iae,99,-1.2472567469959617,-2.3367223341896435,-0.3488266520587211,5
+Final (xy 9 rules + z linear),PID,regulation,wide,final_err,100,6.675083466980646,3.787184721770045,9.677390012434715,0
+Final (xy 9 rules + z linear),Teacher (PPO),regulation,wide,final_err,100,8.198142249780004,5.4903506378492395,10.811211969711191,0
+Final (xy 9 rules + z linear),LQR (tuned xy+z),regulation,wide,final_err,100,34.044528952825246,30.637468404922455,37.560998824430634,0
+Final (xy 9 rules + z linear),E11 Linear 1 rule,regulation,wide,final_err,99,-3.214668954720572,-5.902482236296641,-0.7619389824342307,4
+Final (xy 9 rules + z linear),PID,regulation,wide,effort,100,-14.726570932686366,-16.53909954053007,-12.912939327298902,5
+Final (xy 9 rules + z linear),Teacher (PPO),regulation,wide,effort,100,-6.614662518480614,-8.550159103537284,-4.699492459670092,5
+Final (xy 9 rules + z linear),LQR (tuned xy+z),regulation,wide,effort,100,-13.671236485819064,-15.574124513891233,-11.774502502502397,5
+Final (xy 9 rules + z linear),E11 Linear 1 rule,regulation,wide,effort,99,0.8869695250028913,0.15097972912185081,1.5622914122775442,1
+Final (xy 9 rules + z linear),LQR (tuned xy+z),circle-3.5s,wide,iae,95,44.28965857024955,40.53260473539992,48.06875003013514,0
+Final (xy 9 rules + z linear),Teacher (PPO),circle-3.5s,wide,iae,95,9.5350453391475,7.384876494054748,11.673402158167258,0
+Final (xy 9 rules + z linear),PID,circle-3.5s,wide,iae,95,17.70572200361467,13.198636190415892,22.170778388749323,0
+Final (xy 9 rules + z linear),xy linear + z linear,circle-3.5s,wide,iae,95,-7.206450707381162,-10.970801948757405,-4.01773322502273,5
+Final (xy 9 rules + z linear),IT2 9 rules,circle-3.5s,wide,iae,94,-11.553868287556224,-31.010153947123978,0.2636761985129651,4
+Final (xy 9 rules + z linear),LQR (tuned xy+z),circle-6.0s,wide,iae,95,50.347968604152804,46.2386478289673,54.445262531232245,0
+Final (xy 9 rules + z linear),Teacher (PPO),circle-6.0s,wide,iae,95,7.840890650910128,5.533995646634011,10.15375692345919,0
+Final (xy 9 rules + z linear),PID,circle-6.0s,wide,iae,95,19.282771989371817,13.855184745917008,24.628890352894384,0
+Final (xy 9 rules + z linear),xy linear + z linear,circle-6.0s,wide,iae,95,-5.989016536400573,-9.716601377949573,-2.949120637642053,5
+Final (xy 9 rules + z linear),IT2 9 rules,circle-6.0s,wide,iae,94,-11.821809853922067,-32.329807739771844,0.45918906383232344,4
+Final (xy 9 rules + z linear),LQR (tuned xy+z),eight-3.5s,wide,iae,95,18.605713624133838,15.622868284236775,21.40836022879355,0
+Final (xy 9 rules + z linear),Teacher (PPO),eight-3.5s,wide,iae,95,12.575394883426254,9.1862378141293,15.713824259007405,0
+Final (xy 9 rules + z linear),PID,eight-3.5s,wide,iae,95,7.511023187013881,4.435488560649907,10.38468867142344,0
+Final (xy 9 rules + z linear),xy linear + z linear,eight-3.5s,wide,iae,95,-12.127366213151232,-15.681851669711232,-8.336684211190493,5
+Final (xy 9 rules + z linear),IT2 9 rules,eight-3.5s,wide,iae,95,-9.092752776366801,-20.226805537498635,-1.1343192826761168,4
+Final (xy 9 rules + z linear),LQR (tuned xy+z),eight-6.0s,wide,iae,95,47.7128550556526,43.751349187599345,51.66480017785731,0
+Final (xy 9 rules + z linear),Teacher (PPO),eight-6.0s,wide,iae,95,8.360832237430106,6.1556830653129,10.572736556115142,0
+Final (xy 9 rules + z linear),PID,eight-6.0s,wide,iae,95,18.201495640243092,13.224309704101142,23.105598780637404,0
+Final (xy 9 rules + z linear),xy linear + z linear,eight-6.0s,wide,iae,95,-6.56520524442733,-10.31099100136955,-3.473005293934242,5
+Final (xy 9 rules + z linear),IT2 9 rules,eight-6.0s,wide,iae,94,-11.695554270736611,-31.766007593539932,0.41339709859971896,4

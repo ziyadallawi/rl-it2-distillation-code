@@ -1,0 +1,37 @@
+a,b,task,condition,metric,n_pairs,rel_pct,ci_lo,ci_hi,seeds_a_better
+ANFIS (Gevaert) 4 rules,Final (xy 9 rules + z linear),regulation,train,iae,100,3.6752479476796753,-5.967103103535707,14.830796476694088,3
+ANFIS (Gevaert) 4 rules,PID,regulation,train,iae,100,2.8824739393342504,-5.832318394597123,13.068461297883907,3
+ANFIS (Gevaert) 4 rules,Teacher (PPO),regulation,train,iae,100,10.241286449133503,1.0615777836943368,20.918972647887248,0
+ANFIS (Gevaert) 9 rules,Final (xy 9 rules + z linear),regulation,train,iae,92,31.64268878957986,13.432833615085736,55.11097884521724,0
+ANFIS (Gevaert) 9 rules,PID,regulation,train,iae,92,30.367266394015758,13.228928666199552,52.39902280517845,0
+ANFIS (Gevaert) 9 rules,Teacher (PPO),regulation,train,iae,92,40.173061311652106,21.504439465756963,64.25664475575763,0
+ANFIS (Gevaert) 4 rules,Final (xy 9 rules + z linear),regulation,train,final_err,100,14.571255414617482,-16.050939380709476,48.91057092258684,3
+ANFIS (Gevaert) 4 rules,PID,regulation,train,final_err,100,-0.4007886011004425,-26.078032134184937,28.353839203507587,3
+ANFIS (Gevaert) 4 rules,Teacher (PPO),regulation,train,final_err,100,39.495267359390425,3.6982051405008165,79.43512967248951,1
+ANFIS (Gevaert) 9 rules,Final (xy 9 rules + z linear),regulation,train,final_err,92,162.658168651836,42.99503745819173,418.95701523590486,0
+ANFIS (Gevaert) 9 rules,PID,regulation,train,final_err,92,126.42325164130513,24.772110708863664,345.6881203844437,0
+ANFIS (Gevaert) 9 rules,Teacher (PPO),regulation,train,final_err,92,222.07776856104326,75.61202564122175,536.2125051736339,0
+ANFIS (Gevaert) 4 rules,Final (xy 9 rules + z linear),regulation,train,effort,100,6.951188962329088,0.5546394509199427,14.269914608997754,1
+ANFIS (Gevaert) 4 rules,PID,regulation,train,effort,100,-15.593426181609564,-20.292746087364915,-8.228566442853113,5
+ANFIS (Gevaert) 4 rules,Teacher (PPO),regulation,train,effort,100,-2.6777082973498256,-7.993332284835952,5.817773422284348,4
+ANFIS (Gevaert) 9 rules,Final (xy 9 rules + z linear),regulation,train,effort,92,2.5856023262042824,-2.9328733107740566,7.973679019362771,1
+ANFIS (Gevaert) 9 rules,PID,regulation,train,effort,92,-19.19942595910387,-23.413106957278824,-14.890800203916353,5
+ANFIS (Gevaert) 9 rules,Teacher (PPO),regulation,train,effort,92,-6.928606604334931,-11.465594783883565,-2.1994726377569505,5
+ANFIS (Gevaert) 4 rules,Final (xy 9 rules + z linear),regulation,wide,iae,97,8.072141339758527,-1.3761214940035664,18.45069890868289,2
+ANFIS (Gevaert) 4 rules,PID,regulation,wide,iae,97,13.684033696843729,4.320640406337201,24.443540395103454,0
+ANFIS (Gevaert) 4 rules,Teacher (PPO),regulation,wide,iae,97,14.55580192354805,5.453417586946365,25.07424932717948,0
+ANFIS (Gevaert) 9 rules,Final (xy 9 rules + z linear),regulation,wide,iae,80,38.96338297032737,23.071834282513038,57.99162126632722,0
+ANFIS (Gevaert) 9 rules,PID,regulation,wide,iae,80,46.813030093853804,29.860944017620316,66.52711842421667,0
+ANFIS (Gevaert) 9 rules,Teacher (PPO),regulation,wide,iae,80,48.06498479166012,31.296009036470476,67.8847957849458,0
+ANFIS (Gevaert) 4 rules,Final (xy 9 rules + z linear),regulation,wide,final_err,97,21.912621778661297,-2.536214084004967,50.34058159711359,2
+ANFIS (Gevaert) 4 rules,PID,regulation,wide,final_err,97,30.68163327141864,5.2905868068794355,61.29548697320788,0
+ANFIS (Gevaert) 4 rules,Teacher (PPO),regulation,wide,final_err,97,34.31874104383698,8.780652940430818,64.89370911511294,0
+ANFIS (Gevaert) 9 rules,Final (xy 9 rules + z linear),regulation,wide,final_err,80,96.48625393675196,49.197098109022036,167.51307240550722,0
+ANFIS (Gevaert) 9 rules,PID,regulation,wide,final_err,80,114.43947697874454,63.1091149519439,191.18568898587955,0
+ANFIS (Gevaert) 9 rules,Teacher (PPO),regulation,wide,final_err,80,119.89608839270802,67.63971353211613,199.33651266936067,0
+ANFIS (Gevaert) 4 rules,Final (xy 9 rules + z linear),regulation,wide,effort,97,1.1434604673781839,-1.4564236878573005,3.6442203686010113,2
+ANFIS (Gevaert) 4 rules,PID,regulation,wide,effort,97,-14.372712190845611,-16.084857125596486,-12.375716496844774,5
+ANFIS (Gevaert) 4 rules,Teacher (PPO),regulation,wide,effort,97,-5.944679301519599,-7.769723534385332,-3.7422413077117613,5
+ANFIS (Gevaert) 9 rules,Final (xy 9 rules + z linear),regulation,wide,effort,80,0.8411979176989708,-4.908878932903404,6.296611759894705,2
+ANFIS (Gevaert) 9 rules,PID,regulation,wide,effort,80,-15.81023106159882,-20.287227137522542,-11.483609071606287,5
+ANFIS (Gevaert) 9 rules,Teacher (PPO),regulation,wide,effort,80,-7.001084297997058,-11.771519979663706,-2.369041063784265,5

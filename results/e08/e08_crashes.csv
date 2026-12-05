@@ -1,0 +1,17 @@
+controller,condition,sum,count
+IT2 certified,train,0,100
+IT2 certified,wide,1,100
+IT2 free,train,0,100
+IT2 free,wide,0,100
+IT2 wide-cert,train,0,100
+IT2 wide-cert,wide,0,100
+PID,train,0,100
+PID,wide,0,100
+T1 certified,train,0,100
+T1 certified,wide,1,100
+T1 free,train,0,100
+T1 free,wide,1,100
+T1 wide-cert,train,0,100
+T1 wide-cert,wide,0,100
+Teacher (PPO),train,0,100
+Teacher (PPO),wide,0,100

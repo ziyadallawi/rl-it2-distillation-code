@@ -1,0 +1,14 @@
+# Versions used to produce the results in the paper (Python 3.13).
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.5
+matplotlib==3.11.2
+torch==2.15.0
+gymnasium==1.4.0
+stable-baselines3==2.9.2
+cvxpy==1.9.4
+clarabel==0.11.1
+scikit-learn==1.9.1
+transforms3d==0.4.2
+# gym-pybullet-drones 2.2.0 (learnsyslab), installed from its repository:
+# pip install git+https://github.com/utiasDSL/gym-pybullet-drones.git

@@ -1,0 +1,73 @@
+a,b,task,condition,metric,n_pairs,rel_pct,ci_lo,ci_hi,seeds_a_better
+TSK (Araballi) 16 rules gauss,Final (xy 9 rules + z linear),regulation,train,iae,100,-0.737180749939108,-1.962207790148254,0.4910358442998116,4
+TSK (Araballi) 16 rules gauss,PID,regulation,train,iae,100,-1.4962142189137964,-3.137055416601211,0.1476261425083157,5
+TSK (Araballi) 16 rules tri,Final (xy 9 rules + z linear),regulation,train,iae,100,-1.3570750762848287,-3.2817166950511063,0.6402453137167511,3
+TSK (Araballi) 16 rules tri,PID,regulation,train,iae,100,-2.111368396385259,-4.20939550032836,0.0051959521585609614,5
+TSK (Araballi) 4 rules gauss,Final (xy 9 rules + z linear),regulation,train,iae,100,-3.1095795393196384,-4.4689707662295355,-1.8191042551206313,5
+TSK (Araballi) 4 rules gauss,PID,regulation,train,iae,100,-3.8504719752620242,-5.4051225218396635,-2.267869425242434,5
+TSK (Araballi) 4 rules tri,Final (xy 9 rules + z linear),regulation,train,iae,100,21.476008761079914,19.25756755342356,23.764869896219775,0
+TSK (Araballi) 4 rules tri,PID,regulation,train,iae,100,20.547117590914358,17.261033780215506,23.731171119582637,0
+TSK (Araballi) 8 rules gauss,Final (xy 9 rules + z linear),regulation,train,iae,100,-1.8152303388497812,-2.73116324727546,-0.8265501034225058,5
+TSK (Araballi) 8 rules gauss,PID,regulation,train,iae,100,-2.5660202809391803,-4.30378189910377,-0.7838352754474099,5
+TSK (Araballi) 8 rules tri,Final (xy 9 rules + z linear),regulation,train,iae,100,10.50248591827377,7.139302104560291,13.802548049105605,0
+TSK (Araballi) 8 rules tri,PID,regulation,train,iae,100,9.65750603708001,5.527772714853747,13.964115531035993,0
+TSK (Araballi) 16 rules gauss,Final (xy 9 rules + z linear),regulation,train,final_err,100,-11.856132008942765,-14.567751823826457,-9.2619352940071,5
+TSK (Araballi) 16 rules gauss,PID,regulation,train,final_err,100,-23.37467447844745,-28.19451760656927,-18.636592576108423,5
+TSK (Araballi) 16 rules tri,Final (xy 9 rules + z linear),regulation,train,final_err,100,-11.557914915238348,-17.10823070110493,-5.146348857502599,5
+TSK (Araballi) 16 rules tri,PID,regulation,train,final_err,100,-23.115428062309785,-29.95074623986318,-16.033486710243732,5
+TSK (Araballi) 4 rules gauss,Final (xy 9 rules + z linear),regulation,train,final_err,100,-11.672866815715423,-14.747361349406512,-8.558017786481916,5
+TSK (Araballi) 4 rules gauss,PID,regulation,train,final_err,100,-23.215358176498455,-27.85644425645093,-18.55143002200149,5
+TSK (Araballi) 4 rules tri,Final (xy 9 rules + z linear),regulation,train,final_err,100,33.29246476212243,24.2879983313902,42.38256408425599,0
+TSK (Araballi) 4 rules tri,PID,regulation,train,final_err,100,15.873953965849768,6.084338556634166,25.56875896165756,0
+TSK (Araballi) 8 rules gauss,Final (xy 9 rules + z linear),regulation,train,final_err,100,-12.175829450839624,-14.180127033498861,-9.668340023760482,5
+TSK (Araballi) 8 rules gauss,PID,regulation,train,final_err,100,-23.65259421480664,-28.10806135889542,-19.137430566867295,5
+TSK (Araballi) 8 rules tri,Final (xy 9 rules + z linear),regulation,train,final_err,100,5.700823809775379,-4.708547764457268,17.910315736547762,3
+TSK (Araballi) 8 rules tri,PID,regulation,train,final_err,100,-8.112042086217004,-18.378692597030213,3.958418994721162,3
+TSK (Araballi) 16 rules gauss,Final (xy 9 rules + z linear),regulation,train,effort,100,-2.7877779682568344,-4.528219291798093,-0.8907762304068803,4
+TSK (Araballi) 16 rules gauss,PID,regulation,train,effort,100,-23.279482214431265,-25.0365680526488,-21.406084310064415,5
+TSK (Araballi) 16 rules tri,Final (xy 9 rules + z linear),regulation,train,effort,100,-3.4764082573178756,-6.015422872159778,-0.8153225105049856,4
+TSK (Araballi) 16 rules tri,PID,regulation,train,effort,100,-23.82295371662918,-25.466205586453153,-22.359309281613125,5
+TSK (Araballi) 4 rules gauss,Final (xy 9 rules + z linear),regulation,train,effort,100,2.0545816955486633,-0.519646408713307,4.983640901961848,2
+TSK (Araballi) 4 rules gauss,PID,regulation,train,effort,100,-19.457860478536787,-20.966016126347643,-18.017744526413484,5
+TSK (Araballi) 4 rules tri,Final (xy 9 rules + z linear),regulation,train,effort,100,-25.795971072155105,-28.43975211219966,-23.198865795595868,5
+TSK (Araballi) 4 rules tri,PID,regulation,train,effort,100,-41.437697831239475,-43.27919936389287,-39.63428006424485,5
+TSK (Araballi) 8 rules gauss,Final (xy 9 rules + z linear),regulation,train,effort,100,-3.030691846850286,-4.477418873831473,-1.6705372890758452,5
+TSK (Araballi) 8 rules gauss,PID,regulation,train,effort,100,-23.47119142705378,-25.69873541428399,-21.191610265395482,5
+TSK (Araballi) 8 rules tri,Final (xy 9 rules + z linear),regulation,train,effort,100,-13.970435498555553,-16.927260595106848,-10.90883750699613,5
+TSK (Araballi) 8 rules tri,PID,regulation,train,effort,100,-32.104908256673774,-35.22731247531668,-29.119260455435224,5
+TSK (Araballi) 16 rules gauss,Final (xy 9 rules + z linear),regulation,wide,iae,98,5.637795456091528,2.762465377495624,8.93430773906177,0
+TSK (Araballi) 16 rules gauss,PID,regulation,wide,iae,98,11.270411911726127,8.388895935675079,14.694036581730288,0
+TSK (Araballi) 16 rules tri,Final (xy 9 rules + z linear),regulation,wide,iae,99,8.389703432049473,3.499228092355945,15.286588912042122,0
+TSK (Araballi) 16 rules tri,PID,regulation,wide,iae,99,14.047904394346865,8.72938029757239,21.19081305669726,0
+TSK (Araballi) 4 rules gauss,Final (xy 9 rules + z linear),regulation,wide,iae,100,0.6605366766877018,-1.5130130002581446,3.1704049150073916,1
+TSK (Araballi) 4 rules gauss,PID,regulation,wide,iae,100,5.874144654103532,3.3344927567592286,8.901637517877264,0
+TSK (Araballi) 4 rules tri,Final (xy 9 rules + z linear),regulation,wide,iae,100,32.12316269908351,27.077606473679165,38.59396732018145,0
+TSK (Araballi) 4 rules tri,PID,regulation,wide,iae,100,38.96634472246013,32.96549050173443,45.90701282955469,0
+TSK (Araballi) 8 rules gauss,Final (xy 9 rules + z linear),regulation,wide,iae,100,1.826036483228159,-0.056811828944723294,4.074048615429383,1
+TSK (Araballi) 8 rules gauss,PID,regulation,wide,iae,100,7.10001031293994,4.77032305403866,9.804683460340582,0
+TSK (Araballi) 8 rules tri,Final (xy 9 rules + z linear),regulation,wide,iae,100,16.838528343334403,11.298322511037664,23.7006854564232,0
+TSK (Araballi) 8 rules tri,PID,regulation,wide,iae,100,22.890058600885762,16.42097521595434,30.816886475361972,0
+TSK (Araballi) 16 rules gauss,Final (xy 9 rules + z linear),regulation,wide,final_err,98,13.692463021577394,6.07396473029591,22.84352572339693,0
+TSK (Araballi) 16 rules gauss,PID,regulation,wide,final_err,98,22.307119677523676,14.565112978219005,31.866319226910115,0
+TSK (Araballi) 16 rules tri,Final (xy 9 rules + z linear),regulation,wide,final_err,99,16.733450917143294,1.919157199414271,37.59211525110428,0
+TSK (Araballi) 16 rules tri,PID,regulation,wide,final_err,99,24.93511719808076,9.186915091839381,46.95139011111707,0
+TSK (Araballi) 4 rules gauss,Final (xy 9 rules + z linear),regulation,wide,final_err,100,3.8391056963689363,-1.8814305299289822,11.27266190925524,0
+TSK (Araballi) 4 rules gauss,PID,regulation,wide,final_err,100,10.770452672967819,4.010784239675724,19.055662043205647,0
+TSK (Araballi) 4 rules tri,Final (xy 9 rules + z linear),regulation,wide,final_err,100,47.078568358335545,32.94350643151191,65.36211140862186,0
+TSK (Araballi) 4 rules tri,PID,regulation,wide,final_err,100,56.89618555829463,41.17232133728012,76.33502330454154,0
+TSK (Araballi) 8 rules gauss,Final (xy 9 rules + z linear),regulation,wide,final_err,100,2.61287689306016,-1.8105951991982874,8.18272427301892,2
+TSK (Araballi) 8 rules gauss,PID,regulation,wide,final_err,100,9.462372073542022,4.14935782430252,15.763899448903041,0
+TSK (Araballi) 8 rules tri,Final (xy 9 rules + z linear),regulation,wide,final_err,100,18.04713225192048,4.527895362479668,35.70782986701903,0
+TSK (Araballi) 8 rules tri,PID,regulation,wide,final_err,100,25.926876860113204,11.068225866031518,45.35043501762931,0
+TSK (Araballi) 16 rules gauss,Final (xy 9 rules + z linear),regulation,wide,effort,98,-2.964858634046164,-4.285719226579894,-1.6085117492851528,5
+TSK (Araballi) 16 rules gauss,PID,regulation,wide,effort,98,-17.743654386779028,-18.890335983859774,-16.480957007124346,5
+TSK (Araballi) 16 rules tri,Final (xy 9 rules + z linear),regulation,wide,effort,99,-2.680794915503389,-4.609657657458754,-0.8773510612906026,4
+TSK (Araballi) 16 rules tri,PID,regulation,wide,effort,99,-17.235374247821433,-18.241251005918876,-16.316703696965956,5
+TSK (Araballi) 4 rules gauss,Final (xy 9 rules + z linear),regulation,wide,effort,100,1.8675543164103878,0.0443415561276238,3.846709310164011,1
+TSK (Araballi) 4 rules gauss,PID,regulation,wide,effort,100,-13.1340433273886,-14.074884145727593,-12.241905395025144,5
+TSK (Araballi) 4 rules tri,Final (xy 9 rules + z linear),regulation,wide,effort,100,-16.895034897458043,-18.44132353590331,-15.467066736465716,5
+TSK (Araballi) 4 rules tri,PID,regulation,wide,effort,100,-29.133546531868138,-30.414613609544595,-27.842682609232156,5
+TSK (Araballi) 8 rules gauss,Final (xy 9 rules + z linear),regulation,wide,effort,100,-1.7565590521279277,-2.82874820039655,-0.7644470491658464,5
+TSK (Araballi) 8 rules gauss,PID,regulation,wide,effort,100,-16.22444907002815,-17.586672743517248,-14.797238385809308,5
+TSK (Araballi) 8 rules tri,Final (xy 9 rules + z linear),regulation,wide,effort,100,-7.62512455638379,-9.53478045150124,-5.720466379349188,5
+TSK (Araballi) 8 rules tri,PID,regulation,wide,effort,100,-21.228776112568614,-23.076997512682087,-19.36590220885318,5

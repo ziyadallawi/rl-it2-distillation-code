@@ -1,0 +1,49 @@
+a,b,task,condition,metric,n_pairs,rel_pct,ci_lo,ci_hi,seeds_a_better
+VIPER tree depth 4,Final (xy 9 rules + z linear),regulation,train,iae,100,47.63724254860915,37.07122376541085,58.93390881162482,0
+VIPER tree depth 4,PID,regulation,train,iae,100,46.50830414842908,35.87021025953821,57.77553014696687,0
+VIPER tree depth 6,Final (xy 9 rules + z linear),regulation,train,iae,100,28.421722420143116,18.21589620643387,44.15991023282391,0
+VIPER tree depth 6,PID,regulation,train,iae,100,27.439719428522416,16.005789808018566,43.95628189953804,0
+VIPER tree depth 8,Final (xy 9 rules + z linear),regulation,train,iae,100,1.9913079312374247,-1.8228688669134518,7.184619907927377,2
+VIPER tree depth 8,PID,regulation,train,iae,100,1.211410514972318,-3.4672872884755686,7.181114237393824,3
+VIPER tree depth 4,Final (xy 9 rules + z linear),regulation,train,final_err,100,100.19093810836115,53.81295921068236,152.9405331814276,0
+VIPER tree depth 4,PID,regulation,train,final_err,100,74.0302093456401,33.48420309389112,120.4459438664958,0
+VIPER tree depth 6,Final (xy 9 rules + z linear),regulation,train,final_err,100,66.1220304085612,33.475515534660225,112.06303447828857,0
+VIPER tree depth 6,PID,regulation,train,final_err,100,44.41338854846614,14.773396900033768,85.68934138610214,0
+VIPER tree depth 8,Final (xy 9 rules + z linear),regulation,train,final_err,100,2.9477303911519614,-11.409171692188943,23.985770168476765,4
+VIPER tree depth 8,PID,regulation,train,final_err,100,-10.50536432406872,-24.47926127582838,9.188317208726367,4
+VIPER tree depth 4,Final (xy 9 rules + z linear),regulation,train,effort,100,68.96857991307424,59.79949294223209,77.37856104329819,0
+VIPER tree depth 4,PID,regulation,train,effort,100,33.351102047542085,26.910577682638547,40.04843842469247,0
+VIPER tree depth 6,Final (xy 9 rules + z linear),regulation,train,effort,100,27.31718701051533,20.89309185841202,35.53501400604691,0
+VIPER tree depth 6,PID,regulation,train,effort,100,0.4795519153885936,-6.082636937437908,8.230030427933734,2
+VIPER tree depth 8,Final (xy 9 rules + z linear),regulation,train,effort,100,9.341816067018208,6.756055498398291,12.057435431622423,0
+VIPER tree depth 8,PID,regulation,train,effort,100,-13.706727724659624,-15.363944940053582,-12.16759005955523,5
+VIPER tree depth 4,Final (xy 9 rules + z linear),regulation,train,smooth,100,401.92886980453693,328.95384394616826,488.771486671466,0
+VIPER tree depth 4,PID,regulation,train,smooth,100,228.36278081160717,181.6909726707044,282.07527983494083,0
+VIPER tree depth 6,Final (xy 9 rules + z linear),regulation,train,smooth,100,252.16397738559306,215.26147950518583,294.0831569500379,0
+VIPER tree depth 6,PID,regulation,train,smooth,100,130.38631541764337,108.73469283834751,155.21741720064293,0
+VIPER tree depth 8,Final (xy 9 rules + z linear),regulation,train,smooth,100,130.4522813128042,115.83942350825896,147.37388533783547,0
+VIPER tree depth 8,PID,regulation,train,smooth,100,50.762302167874125,42.28204795512145,59.940537134923574,0
+VIPER tree depth 4,Final (xy 9 rules + z linear),regulation,wide,iae,95,81.14003267585957,66.04291984886389,98.31586138059465,0
+VIPER tree depth 4,PID,regulation,wide,iae,95,91.22012897910616,74.93345622068941,109.32273047817823,0
+VIPER tree depth 6,Final (xy 9 rules + z linear),regulation,wide,iae,93,49.39323162826651,27.733545951401744,80.95885009646352,0
+VIPER tree depth 6,PID,regulation,wide,iae,93,57.451206848281196,33.83560392619011,91.15142466581312,0
+VIPER tree depth 8,Final (xy 9 rules + z linear),regulation,wide,iae,99,18.035958042181004,6.345408224739548,31.883519898247673,0
+VIPER tree depth 8,PID,regulation,wide,iae,99,24.262518456509127,11.391264290500901,39.65597861993194,0
+VIPER tree depth 4,Final (xy 9 rules + z linear),regulation,wide,final_err,95,167.00212547315746,124.03890168043152,220.28178837351075,0
+VIPER tree depth 4,PID,regulation,wide,final_err,95,192.2008093970728,146.3635150128058,248.94543652023015,0
+VIPER tree depth 6,Final (xy 9 rules + z linear),regulation,wide,final_err,93,106.23492269764222,45.02288721288608,193.89518828812152,0
+VIPER tree depth 6,PID,regulation,wide,final_err,93,125.87142959525539,58.117271325934226,223.2183527810745,0
+VIPER tree depth 8,Final (xy 9 rules + z linear),regulation,wide,final_err,99,45.48593082499528,12.207646815147045,85.17741795582529,0
+VIPER tree depth 8,PID,regulation,wide,final_err,99,55.81187269909108,19.43028911033129,99.36572970505138,0
+VIPER tree depth 4,Final (xy 9 rules + z linear),regulation,wide,effort,95,29.256443445177563,22.943017058952446,34.82251452888704,0
+VIPER tree depth 4,PID,regulation,wide,effort,95,8.475017910892362,3.8666701672175323,13.217812162943838,0
+VIPER tree depth 6,Final (xy 9 rules + z linear),regulation,wide,effort,93,15.443626611347039,8.17036240615608,22.93719709539424,0
+VIPER tree depth 6,PID,regulation,wide,effort,93,-3.463149629805597,-10.12632132455274,2.978817280029101,3
+VIPER tree depth 8,Final (xy 9 rules + z linear),regulation,wide,effort,99,4.392118551047414,2.157722872381651,6.574272838961419,0
+VIPER tree depth 8,PID,regulation,wide,effort,99,-11.26503163857349,-12.412884461121523,-9.93147036616241,5
+VIPER tree depth 4,Final (xy 9 rules + z linear),regulation,wide,smooth,95,104.24549774338416,81.2485406334746,132.19445318810645,0
+VIPER tree depth 4,PID,regulation,wide,smooth,95,38.2247286181676,23.53435906211369,54.69635775412131,0
+VIPER tree depth 6,Final (xy 9 rules + z linear),regulation,wide,smooth,93,51.616285560841966,30.081708993983128,74.39420091376208,0
+VIPER tree depth 6,PID,regulation,wide,smooth,93,2.499235994576601,-9.103555025572287,15.18362185385175,2
+VIPER tree depth 8,Final (xy 9 rules + z linear),regulation,wide,smooth,99,29.835764544712447,12.744168322984779,46.317547710838966,0
+VIPER tree depth 8,PID,regulation,wide,smooth,99,-11.987860578597926,-20.26722423436411,-2.5348191886289286,5
