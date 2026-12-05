@@ -52,6 +52,8 @@ The rule weights of the student are computed in the log domain (`STABLE_NORM = T
 
 The simulation, training and analysis code was written and run with the assistance of an AI assistant (Claude, Anthropic) under the direction of the author, who specified every experiment and checked the code and the results.
 
-## Availability and license
+## License and citation
 
-This repository is shared by the author on request. No license is granted for redistribution; please contact the author (ziyad.allawi@coeng.uobaghdad.edu.iq) before reusing the code. If you use it, please cite the paper (reference to be added after publication).
+The code is released under the MIT License (see `LICENSE`). The result files and trained models are provided under the same terms. If you use this repository, please cite the paper (reference to be added after publication).
+
+Contact: Ziyad T. Allawi, ziyad.allawi@coeng.uobaghdad.edu.iq
